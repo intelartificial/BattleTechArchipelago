@@ -87,6 +87,8 @@ internal static class Mod
             }
             else
             {
+                CareerScore.Hide(sim);
+                ShowVictory(sim);
                 Pilots.RefreshHiringHall(sim, Session.Save);
                 Flashpoints.Refresh(sim, Session.Save);
                 if (!Equipment.IsLootBoxOpen(sim))
@@ -287,6 +289,20 @@ internal static class Mod
             s_news.Add(item);
             Session.MarkNextItemGranted();
         }
+    }
+
+    private static void ShowVictory(SimGameState sim)
+    {
+        if (!Session.TakeVictory())
+        {
+            return;
+        }
+        Main.Log.Log("The goal is reached.");
+        Main.Try("show the victory", () => sim.InterruptQueue.QueuePauseNotification("Archipelago goal reached!",
+            "You did it, Commander! Your goal is complete.\n\n" + (Session.SaveMatchesRoom
+                ? "All remaining items in your world have been released."
+                : "All remaining items in your world will be released once the client is connected to your room."),
+            sim.GetCrewPortrait(SimGameCrew.Crew_Darius), ""));
     }
 
     private static void ShowNews(SimGameState sim)

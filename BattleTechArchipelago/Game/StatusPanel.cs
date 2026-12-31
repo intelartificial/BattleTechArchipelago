@@ -37,6 +37,10 @@ internal sealed class StatusPanel : MonoBehaviour
         if (save != null)
         {
             GUILayout.Label($"Items: {save.Granted} of {save.Received.Count}     Checks: {save.CheckList.Count}");
+            if (Campaign.IsGoalReached(save))
+            {
+                GUILayout.Label("GOAL REACHED");
+            }
             GUILayout.Label($"Showdown needs {save.ShowdownRequirement} missions, {Campaign.CompletedBeforeFinal(save)} done.");
             GUILayout.Space(8);
             GUILayout.Label("LAST ITEMS");

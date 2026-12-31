@@ -197,9 +197,14 @@ public class ApSessionTests
         _session.AddCheck(Checks.Mission(missions[16].ContractId));
         Assert.Equal(MissionStatus.Available, Status(1)); // The others stay playable.
         Assert.False(Campaign.IsGoalReached(_session.Save));
+        Assert.False(_session.TakeVictory());
         _session.AddCheck(Checks.Flashpoint("fp_b"));
         Assert.True(Campaign.IsGoalReached(_session.Save));
         Assert.True((bool)_sent.Last()["goal"]);
+        Assert.True(_session.TakeVictory());
+        _session.SetSave(SaveState.Deserialize(_session.Save.Serialize()));
+        Assert.False(_session.TakeVictory()); // Only shown once, also after loading.
+        Assert.True((bool)_sent.Last()["save"]["goal"]); // Sent again after loading, in case it was lost.
     }
 
     [Fact]

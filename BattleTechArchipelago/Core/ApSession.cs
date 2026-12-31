@@ -164,6 +164,18 @@ public sealed class ApSession
         }
     }
 
+    /// <summary>Returns true once after the goal was reached, when it is time to tell the player.</summary>
+    public bool TakeVictory()
+    {
+        if (Save == null || Save.VictoryShown || !Campaign.IsGoalReached(Save))
+        {
+            return false;
+        }
+        Save.VictoryShown = true;
+        SaveChanged = true;
+        return true;
+    }
+
     /// <summary>Remembers that a mission of a flashpoint was played, so that finishing the flashpoint counts.</summary>
     public void OnFlashpointMissionPlayed(string id)
     {

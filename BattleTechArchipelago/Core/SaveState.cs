@@ -45,6 +45,8 @@ public sealed class SaveState
     [JsonProperty("dismissed_pilots")] public Dictionary<string, PilotProgress> DismissedPilots = new();
     /// <summary>The unfinished flashpoints in which a mission was played since they were started.</summary>
     [JsonProperty("played_flashpoints")] public HashSet<string> PlayedFlashpoints = new();
+    /// <summary>Whether the player was told that the goal is reached.</summary>
+    [JsonProperty("victory_shown")] public bool VictoryShown;
 
     private HashSet<string> _checks;
 
