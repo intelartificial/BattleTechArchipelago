@@ -1,0 +1,127 @@
+id,callsign,first_name,last_name,category,source,is_ronin,is_backer,gunnery,piloting,guts,tactics,health,abilities,tags
+pilot_backer_Alaniz,Dragon 66,Zin,Ala,backer_ronin,Base,true,true,3,5,2,5,3,AbilityDefP5|AbilityDefT5A,pilot_backer|BLACKLISTED|pilot_military|pilot_merchant|pilot_dependable|pilot_gladiator|name_Dragon_66|pilot_davion
+pilot_backer_Archangel,Archangel,Michael,Castro,backer_ronin,Base,true,true,5,4,8,3,3,AbilityDefG5|AbilityDefGu5|AbilityDefGu8,pilot_backer|BLACKLISTED|pilot_criminal|pilot_brave|pilot_reckless|pilot_lucky|name_Archangel|pilot_periphery
+pilot_backer_Bemis,VonKobra,Reggie,von Kaas,backer_ronin,Base,true,true,5,3,3,4,3,AbilityDefG5,pilot_backer|BLACKLISTED|pilot_military|pilot_merchant|pilot_mechwarrior|pilot_command|pilot_comstar|name_VonKobra|pilot_periphery
+pilot_backer_Bixby,Arbiter,James,Bixby,backer_ronin,Base,true,true,3,2,2,4,3,,pilot_backer|BLACKLISTED|pilot_military|pilot_merchant|pilot_mechwarrior|name_Arbiter|pilot_steiner
+pilot_backer_Bono,T-Bone,Tony,Bono,backer_ronin,Base,true,true,4,2,3,2,3,,pilot_backer|BLACKLISTED|pilot_military|pilot_gladiator|pilot_mechwarrior|name_T-Bone|pilot_steiner
+pilot_backer_Bozeman,Finn,Brett,Bozeman,backer_ronin,Base,true,true,4,3,2,4,3,,pilot_backer|BLACKLISTED|pilot_noble|pilot_bookish|pilot_military|pilot_mechwarrior|name_Finn|pilot_davion
+pilot_backer_Brewer,Bronzite,Astraeus,Veisi,backer_ronin,Base,true,true,3,4,2,4,3,,pilot_backer|BLACKLISTED|pilot_tech|pilot_spacer|pilot_military|pilot_merchant|pilot_mechwarrior|name_Bronzite|pilot_marik
+pilot_backer_Brown,Bootcamp,Andaelas,Alistair,backer_ronin,Base,true,true,4,2,6,1,3,AbilityDefGu5,pilot_backer|BLACKLISTED|pilot_military|pilot_brave|pilot_command|pilot_mechwarrior|name_Bootcamp|pilot_steiner
+pilot_backer_Chang,Falcon,Peter,Chang,backer_ronin,Base,true,true,3,3,4,5,3,AbilityDefT5A,pilot_backer|BLACKLISTED|pilot_merchant|pilot_bookish|pilot_lucky|pilot_military|pilot_mechwarrior|name_Falcon|pilot_liao
+pilot_backer_Chik,Paradox,Edward,Chik,backer_ronin,Base,true,true,3,2,2,8,3,AbilityDefT5A|AbilityDefT8A,pilot_backer|BLACKLISTED|pilot_merchant|pilot_bookish|pilot_gladiator|pilot_military|pilot_mechwarrior|name_Paradox|pilot_steiner
+pilot_backer_Chung,Scrub,Abe,Chung,backer_ronin,Base,true,true,2,2,2,9,3,AbilityDefT5A|AbilityDefT8A,pilot_backer|BLACKLISTED|pilot_noble|pilot_bookish|pilot_merchant|pilot_military|pilot_mechwarrior|name_Scrub|pilot_liao
+pilot_backer_Cleary,Exodus,Kenrik,DelVillar,backer_ronin,Base,true,true,5,2,5,1,3,AbilityDefG5|AbilityDefGu5,pilot_backer|BLACKLISTED|pilot_criminal|pilot_military|pilot_command|pilot_mechwarrior|name_Exodus|pilot_davion
+pilot_backer_Cochran,Gridlock,Diana,Lunari,backer_ronin,Base,true,true,4,2,4,3,3,,pilot_backer|BLACKLISTED|pilot_military|pilot_mechwarrior|pilot_reckless|pilot_dependable|name_Gridlock|pilot_periphery
+pilot_backer_Coldfire,Coldfire,Hadden,Cornichon,backer_ronin,Base,true,false,3,4,6,2,3,AbilityDefGu5,pilot_backer|BLACKLISTED|pilot_tech|pilot_merchant|pilot_mechwarrior|pilot_lucky|pilot_brave|name_Coldfire|pilot_magistracy
+pilot_backer_Doochin,El Duce,Adam,Doochin,backer_ronin,Base,true,true,3,3,5,4,3,AbilityDefGu5,pilot_backer|BLACKLISTED|pilot_criminal|pilot_spacer|pilot_lucky|pilot_bookish|pilot_mechwarrior|pilot_military|name_El_Duce|pilot_steiner
+pilot_backer_Doukas,Popo,Aaron,Doukas,backer_ronin,Base,true,true,2,4,2,5,3,AbilityDefT5A,pilot_backer|BLACKLISTED|pilot_tech|pilot_military|pilot_merchant|pilot_mechwarrior|name_Popo|pilot_kurita
+pilot_backer_Durand,Bullet Trap,Josh,Durand,backer_ronin,Base,true,true,4,3,4,2,3,,pilot_backer|BLACKLISTED|pilot_tech|pilot_command|pilot_military|pilot_mechwarrior|name_Bullet_Trap|pilot_davion
+pilot_backer_Eck,Eck,Chris,Eck,backer_ronin,Base,true,true,3,2,2,6,3,AbilityDefT5A,pilot_backer|BLACKLISTED|pilot_bookish|pilot_military|pilot_command|pilot_gladiator|name_Eck|pilot_liao
+pilot_backer_Eckett,Mummy Bear,Sandy,Bodenstedt,backer_ronin,Base,true,true,3,3,3,6,3,AbilityDefT5A,pilot_backer|BLACKLISTED|pilot_bookish|pilot_spacer|pilot_lucky|pilot_merchant|pilot_cautious|pilot_mechwarrior|name_Mummy_Bear|pilot_steiner
+pilot_backer_Endorf,Hammer,James,Adalwulf,backer_ronin,Base,true,true,5,2,6,2,3,AbilityDefG5|AbilityDefGu5,pilot_backer|BLACKLISTED|pilot_military|pilot_spacer|pilot_command|pilot_athletic|pilot_mechwarrior|name_Hammer|pilot_steiner
+pilot_backer_FalkA,Phantom,Alioth,Liadar,backer_ronin,Base,true,true,3,5,3,4,3,AbilityDefP5,pilot_backer|BLACKLISTED|pilot_noble|pilot_tech|pilot_spacer|pilot_military|pilot_command|pilot_mechwarrior|name_Phantom|pilot_periphery
+pilot_backer_FalkM,Gearhead,Marcus,Dubrovski,backer_ronin,Base,true,true,2,4,2,3,3,,pilot_backer|BLACKLISTED|pilot_tech|pilot_military|pilot_criminal|pilot_gladiator|name_Gearhead|pilot_periphery
+pilot_backer_Fielding,WeaselCakes,Todd,Stevenson,backer_ronin,Base,true,true,3,3,3,4,3,,pilot_backer|BLACKLISTED|pilot_tech|pilot_spacer|pilot_criminal|pilot_military|pilot_mechwarrior|pilot_brave|name_WeaselCakes|pilot_marik
+pilot_backer_Gibbs,Whisper,Whitney,Upton,backer_ronin,Base,true,true,3,2,1,3,3,,pilot_backer|BLACKLISTED|pilot_noble|pilot_military|pilot_mechwarrior|pilot_bookish|name_Whisper|pilot_taurian
+pilot_backer_Godfrey,God,Joshua,Godfrey,backer_ronin,Base,true,true,1,1,1,6,3,AbilityDefT5A,pilot_backer|BLACKLISTED|pilot_noble|pilot_merchant|pilot_bookish|name_God|pilot_liao
+pilot_backer_Hardie,Jester,Jeremiah,Bloodstone,backer_ronin,Base,true,true,4,3,3,5,3,AbilityDefT5A,pilot_backer|BLACKLISTED|pilot_military|pilot_command|pilot_merchant|pilot_mechwarrior|name_Jester|pilot_steiner
+pilot_backer_Helterbran,Pathfinder,Donovan,Gerhard,backer_ronin,Base,true,true,3,4,5,3,3,AbilityDefGu5,pilot_backer|BLACKLISTED|pilot_tech|pilot_military|pilot_merchant|pilot_criminal|pilot_spacer|pilot_lucky|pilot_mechwarrior|name_Pathfinder|pilot_periphery
+pilot_backer_Heysek,Sabercat,Thomas,Hayes,backer_ronin,Base,true,true,2,2,1,6,3,AbilityDefT5A,pilot_backer|BLACKLISTED|pilot_merchant|pilot_bookish|pilot_mechwarrior|name_Sabercat|pilot_davion
+pilot_backer_Hill,Dust Raker,Zachary,Shiseo-Yen,backer_ronin,Base,true,true,3,3,7,2,3,AbilityDefGu5,pilot_backer|BLACKLISTED|pilot_military|pilot_brave|pilot_tech|pilot_mechwarrior|name_Dust_Raker|pilot_kurita
+pilot_backer_Hollabaugh,Deedah,Phaelon,Halder,backer_ronin,Base,true,true,3,2,1,5,3,AbilityDefT5A,pilot_backer|BLACKLISTED|pilot_noble|pilot_military|pilot_merchant|pilot_mechwarrior|name_Deedah|pilot_davion
+pilot_backer_Hording,Paladin,Aaron,Morrow,backer_ronin,Base,true,true,5,3,3,2,3,AbilityDefG5,pilot_backer|BLACKLISTED|pilot_military|pilot_mechwarrior|name_Paladin|pilot_steiner
+pilot_backer_Hurtado,Brother,Teo,Navarro,backer_ronin,Base,true,true,5,2,4,2,3,AbilityDefG5,pilot_backer|BLACKLISTED|pilot_criminal|pilot_cautious|pilot_military|pilot_command|pilot_mechwarrior|name_Brother|pilot_davion
+pilot_backer_Huxley,Strider,Llana,Huxley,backer_ronin,Base,true,true,4,4,4,3,3,,pilot_backer|BLACKLISTED|pilot_military|pilot_command|pilot_criminal|pilot_spacer|pilot_merchant|pilot_mechwarrior|name_Strider|pilot_liao
+pilot_backer_Jakes,McWraith,Aidan,McRae,backer_ronin,Base,true,true,4,2,2,3,3,,pilot_backer|BLACKLISTED|pilot_noble|pilot_military|pilot_mechwarrior|name_McWraith|pilot_davion
+pilot_backer_Kaufman,War Boar,Siegfried,Krauss,backer_ronin,Base,true,true,4,3,3,5,3,AbilityDefT5A,pilot_backer|BLACKLISTED|pilot_noble|pilot_military|pilot_mechwarrior|pilot_lucky|pilot_gladiator|name_War_Boar|pilot_steiner
+pilot_backer_Keane,Munin,Victoria,Samson,backer_ronin,Base,true,true,5,3,3,2,3,AbilityDefG5,pilot_backer|BLACKLISTED|pilot_noble|pilot_military|pilot_mechwarrior|pilot_criminal|name_Munin|pilot_kurita
+pilot_backer_Korwes,Omega,Lorenzo,Raldoron,backer_ronin,Base,true,true,3,4,2,4,3,,pilot_backer|BLACKLISTED|pilot_tech|pilot_spacer|pilot_military|pilot_merchant|pilot_mechwarrior|name_Omega|pilot_davion
+pilot_backer_Lemos,Sabrewolf,Zebak,Koga,backer_ronin,Base,true,true,4,3,3,3,3,,pilot_backer|BLACKLISTED|pilot_military|pilot_merchant|pilot_mechwarrior|name_Sabrewolf|pilot_periphery
+pilot_backer_Leone,Succubus,Viona,Heinrici,backer_ronin,Base,true,true,3,2,1,3,3,,pilot_backer|BLACKLISTED|pilot_military|pilot_gladiator|pilot_naive|name_Succubus|pilot_steiner
+pilot_backer_Liebenow,Kingwolf,Jason,Castro,backer_ronin,Base,true,true,3,2,1,3,3,,pilot_backer|BLACKLISTED|pilot_noble|pilot_military|pilot_mechwarrior|pilot_wealthy|name_Kingwolf|pilot_davion
+pilot_backer_Loving,M4J35T1C,Matthew,Osis,backer_ronin,Base,true,true,6,4,3,2,3,AbilityDefG5,pilot_backer|BLACKLISTED|pilot_criminal|pilot_gladiator|pilot_military|pilot_mechwarrior|name_M4J35T1C|pilot_periphery
+pilot_backer_Metke,Tinker,Lantalia,Metke,backer_ronin,Base,true,true,3,4,2,6,3,AbilityDefT5A,pilot_backer|BLACKLISTED|pilot_noble|pilot_bookish|pilot_tech|pilot_spacer|pilot_mechwarrior|name_Tinker|pilot_davion
+pilot_backer_Miller,Deadeye,Chris,Winzar,backer_ronin,Base,true,true,4,3,3,1,3,,pilot_backer|BLACKLISTED|pilot_military|pilot_mechwarrior|pilot_gladiator|pilot_bookish|name_Deadeye|pilot_steiner
+pilot_backer_Mzik,Big Sly,Duncan,Bronski,backer_ronin,Base,true,true,4,4,4,3,3,,pilot_backer|BLACKLISTED|pilot_military|pilot_command|pilot_merchant|pilot_athletic|pilot_mechwarrior|name_Big_Sly|pilot_marik
+pilot_backer_Nick,Corsair,Christoph,Nick,backer_ronin,Base,true,true,3,3,7,2,3,AbilityDefGu5,pilot_backer|BLACKLISTED|pilot_military|pilot_criminal|pilot_spacer|pilot_lucky|pilot_mechwarrior|name_Corsair|pilot_tortuga
+pilot_backer_Oliver,Skyros,Garrat,Dardai,backer_ronin,Base,true,true,5,2,4,2,3,AbilityDefG5,pilot_backer|BLACKLISTED|pilot_criminal|pilot_cautious|pilot_military|pilot_mechwarrior|name_Skyros|pilot_taurian
+pilot_backer_Piazza,Rook,Michael,Dark,backer_ronin,Base,true,true,4,2,2,3,3,,pilot_backer|BLACKLISTED|pilot_military|pilot_mechwarrior|name_Rook|pilot_steiner
+pilot_backer_Reichenbach,Flatline,Lars,Reichenbach,backer_ronin,Base,true,true,5,3,5,2,3,AbilityDefG5|AbilityDefGu5,pilot_backer|BLACKLISTED|pilot_military|pilot_brave|pilot_mechwarrior|pilot_gladiator|name_Flatline|pilot_steiner
+pilot_backer_Reidinger,Ariamaki,Ariamaki,Risenki,backer_ronin,Base,true,true,3,4,3,5,3,AbilityDefT5A,pilot_backer|BLACKLISTED|pilot_noble|pilot_tech|pilot_spacer|pilot_lucky|pilot_gladiator|name_Ariamaki|pilot_periphery
+pilot_backer_Reinke,Ronin,Kyone,Akashi,backer_ronin,Base,true,true,8,4,5,3,3,AbilityDefG5|AbilityDefGu5|AbilityDefG8,pilot_backer|BLACKLISTED|pilot_military|pilot_lucky|pilot_gladiator|pilot_dependable|name_Ronin|pilot_kurita
+pilot_backer_Ryia,Death Krusade,Todd,Ryia,backer_ronin,Base,true,true,5,4,4,2,3,AbilityDefG5,pilot_backer|BLACKLISTED|pilot_military|pilot_dependable|pilot_command|pilot_gladiator|name_Death_Krusade|pilot_periphery
+pilot_backer_Saada,Spenthia,Karina,Marsin,backer_ronin,Base,true,true,3,1,3,2,3,,pilot_backer|BLACKLISTED|pilot_noble|pilot_criminal|name_Spenthia|pilot_davion
+pilot_backer_Sampson,Live Fire,Jeffrey,Scott,backer_ronin,Base,true,true,3,2,1,3,3,,pilot_backer|BLACKLISTED|pilot_noble|pilot_military|pilot_gladiator|name_Live_Fire|pilot_marik
+pilot_backer_Shields,Bearclaw,Björn,Hummel,backer_ronin,Base,true,true,4,2,6,1,3,AbilityDefGu5,pilot_backer|BLACKLISTED|pilot_military|pilot_brave|pilot_command|pilot_mechwarrior|name_Bearclaw|pilot_steiner
+pilot_backer_Shvartz,Varangian,Soren,Holmgren,backer_ronin,Base,true,true,4,3,3,3,3,,pilot_backer|BLACKLISTED|pilot_tech|pilot_command|pilot_mechwarrior|name_Varangian|pilot_kurita
+pilot_backer_Slipais,Adrenaline,Aidan,Slipais,backer_ronin,Base,true,true,4,2,2,5,3,AbilityDefT5A,pilot_backer|BLACKLISTED|pilot_military|pilot_command|pilot_gladiator|name_Adrenaline|pilot_davion
+pilot_backer_SwansonA,Coach,Auri,Tilson,backer_ronin,Base,true,true,4,4,3,2,3,,pilot_backer|BLACKLISTED|pilot_military|pilot_merchant|pilot_gladiator|name_Coach|pilot_periphery
+pilot_backer_SwansonK,Ulysses,Sven,Toraldsen,backer_ronin,Base,true,true,6,3,3,3,3,AbilityDefG5,pilot_backer|BLACKLISTED|pilot_military|pilot_mechwarrior|pilot_dependable|pilot_cautious|name_Ulysses|pilot_liao
+pilot_backer_Test9,Test9,Vincent,Johnson,backer_ronin,Base,true,true,6,5,4,5,3,AbilityDefG5|AbilityDefP5,pilot_backer|BLACKLISTED|pilot_military|pilot_mechwarrior|pilot_command|pilot_dependable|pilot_bookish|name_Test9|pilot_davion
+pilot_backer_Thomas,Hacker,Daksis,Rand,backer_ronin,Base,true,true,2,3,2,6,3,AbilityDefT5A,pilot_backer|BLACKLISTED|pilot_bookish|pilot_tech|pilot_military|pilot_merchant|pilot_mechwarrior|pilot_criminal|name_Hacker|pilot_kurita
+pilot_backer_Voyls,GV,Griffin,Voyls,backer_ronin,Base,true,true,3,4,2,4,3,,pilot_backer|BLACKLISTED|pilot_tech|pilot_spacer|pilot_military|pilot_mechwarrior|name_GV|pilot_marik
+pilot_backer_Woods,Ice Trey,Michael,Woods,backer_ronin,Base,true,true,3,2,1,3,3,,pilot_backer|BLACKLISTED|pilot_military|pilot_mechwarrior|name_Ice_Trey|pilot_kurita
+pilot_contract_ShowTheFlag,VIP,VIP,,contract_npc,Base,false,false,1,2,3,1,3,,pilot_npc_recruit|BLACKLISTED
+pilot_contract_TagTeam_Leader,Agamemnon,Agamemnon,,contract_npc,Base,false,false,8,4,5,4,3,AbilityDefG5|AbilityDefG8|AbilityDefGu5,pilot_npc_recruit|BLACKLISTED
+pilot_contract_TheProfessional,The Professional,The Professional,,contract_npc,Base,false,false,9,5,8,7,3,AbilityDefG5|AbilityDefG8|AbilityDefT5A,pilot_npc_recruit|BLACKLISTED
+pilot_contract_TrainingDay_1,Guano,Guano,,contract_npc,Base,false,false,2,2,3,1,3,,pilot_npc_recruit|BLACKLISTED
+pilot_contract_TrainingDay_2,Stubble,Stubble,,contract_npc,Base,false,false,3,2,2,1,3,,pilot_npc_recruit|BLACKLISTED
+pilot_contract_TrainingDay_3,Burger Time,Burger Time,,contract_npc,Base,false,false,2,1,2,3,3,,pilot_npc_recruit|BLACKLISTED
+pilot_contract_TrainingDay_4,Flapjacks,Flapjacks,,contract_npc,Base,false,false,3,2,1,2,3,,pilot_npc_recruit|BLACKLISTED
+pilot_contract_TrainingDay_5,Pontoon,Pontoon,,contract_npc,Base,false,false,1,2,1,3,3,,pilot_npc_recruit|BLACKLISTED
+pilot_fp_Beta,Beta,Beta,,flashpoint_npc,Base,false,false,8,4,4,5,3,AbilityDefG5|AbilityDefG8|AbilityDefT5A,pilot_npc_sharpshooter|pilot_npc_dynamic|pilot_npc_d7|BLACKLISTED
+pilot_fp_BH_BountyHunter,The Bounty Hunter,Unknown,Unknown,flashpoint_npc,Base,false,false,10,10,10,10,3,AbilityDefG5|AbilityDefP5|AbilityDefGu5|AbilityDefT5A|AbilityDefG8|AbilityDefP8|AbilityDefHiredGuns|AbilityDefBPerfectAim,pilot_cannot_be_headshot|BLACKLISTED
+pilot_fp_BH_Geist,Geist,Unknown,Unknown,flashpoint_npc,Base,false,false,10,6,8,6,3,AbilityDefG5|AbilityDefP5|AbilityDefGu5|AbilityDefT5A|AbilityDefG8|AbilityDefHiredGuns,BLACKLISTED
+pilot_fp_BH_Geronimo,Geronimo,Unknown,Unknown,flashpoint_npc,Base,false,false,6,8,6,10,3,AbilityDefG5|AbilityDefP5|AbilityDefGu5|AbilityDefT5A|AbilityDefT8A|AbilityDefHiredGuns,BLACKLISTED
+pilot_fp_BH_Reaper,Reaper,Unknown,Unknown,flashpoint_npc,Base,false,false,8,6,10,6,3,AbilityDefG5|AbilityDefP5|AbilityDefGu5|AbilityDefT5A|AbilityDefGu8|AbilityDefHiredGuns,BLACKLISTED
+pilot_fp_BW_ColinMaclaren,Colin Maclaren,Colin,Maclaren,flashpoint_npc,Base,false,false,8,10,6,6,3,AbilityDefG5|AbilityDefP5|AbilityDefGu5|AbilityDefT5A|AbilityDefP8|AbilityDefBWCL,BLACKLISTED
+pilot_fp_BW_JohnHayes,John Hayes,John,Hayes,flashpoint_npc,Base,false,false,10,8,6,6,3,AbilityDefG5|AbilityDefP5|AbilityDefGu5|AbilityDefT5A|AbilityDefG8|AbilityDefBWCL,BLACKLISTED
+pilot_fp_BW_LynnSheridan,Lynn Sheridan,Lynn,Sheridan,flashpoint_npc,Base,false,false,6,8,10,6,3,AbilityDefG5|AbilityDefP5|AbilityDefGu5|AbilityDefT5A|AbilityDefGu8|AbilityDefBWCL,BLACKLISTED
+pilot_fp_BW_NatashaKerensky,Natasha Kerensky,Natasha,Kerensky,flashpoint_npc,Base,false,false,10,10,10,10,3,AbilityDefG5|AbilityDefP5|AbilityDefGu5|AbilityDefT5A|AbilityDefG8|AbilityDefP8|AbilityDefGu8|AbilityDefT8A|AbilityDefBWCL|AbilityDefBWidowsKiss,pilot_cannot_be_headshot|BLACKLISTED
+pilot_fp_Diva,Diva,Diva,,flashpoint_npc,Base,false,false,6,4,4,7,3,AbilityDefT5A,pilot_npc_tactician|pilot_npc_dynamic|pilot_npc_d7|BLACKLISTED
+pilot_fp_DominikZhao,Whistler,Dominik,Zhao,flashpoint_npc,Base,false,false,8,4,4,5,3,AbilityDefG5|AbilityDefG8|AbilityDefT5A,pilot_npc_sharpshooter|pilot_npc_dynamic|pilot_npc_d7|BLACKLISTED
+pilot_fp_KellHound_1,Rox,Rox,,flashpoint_npc,Base,false,false,8,5,5,6,3,AbilityDefG5|AbilityDefG8|AbilityDefT5A,pilot_npc_sharpshooter|pilot_npc_dynamic|pilot_npc_d8|BLACKLISTED
+pilot_fp_KellHound_2,Mania,Mania,,flashpoint_npc,Base,false,false,3,10,4,5,3,AbilityDefP5|AbilityDefP8|AbilityDefT5A,pilot_npc_pilot|pilot_npc_dynamic|pilot_npc_d6|BLACKLISTED
+pilot_fp_MorganKell,Morgan Kell,Morgan Kell,,flashpoint_npc,Base,false,false,9,7,6,5,3,AbilityDefG5|AbilityDefG8|AbilityDefP5,pilot_npc_skirmisher|pilot_npc_dynamic|pilot_npc_d9|BLACKLISTED
+pilot_fp_OrchidZhao,Thresher,Orchid,Zhao,flashpoint_npc,Base,false,false,8,4,5,4,3,AbilityDefG5|AbilityDefG8|AbilityDefGu5,pilot_npc_lancer|pilot_npc_dynamic|pilot_npc_d7|BLACKLISTED
+pilot_fp_steelBeast,STEEL BEAST,THE STEEL BEAST,,flashpoint_npc,Base,false,false,5,4,8,4,3,AbilityDefGu5|AbilityDefGu8|AbilityDefG5,pilot_npc_gladiator|pilot_npc_dynamic|pilot_npc_d7|BLACKLISTED
+pilot_fp_StienerLongRoad,MATCHSTICK,Siegfried,,flashpoint_npc,Base,false,false,6,7,6,5,3,AbilityDefP5|AbilityDefGu5,BLACKLISTED
+pilot_fp_Talon,Gunner,Talon,,flashpoint_npc,Base,false,false,7,6,4,4,3,AbilityDefG5,pilot_npc_gunner|pilot_npc_dynamic|pilot_npc_d7|BLACKLISTED
+pilot_fp_Valravn,Valravn,Valravn,,flashpoint_npc,Base,false,false,4,8,5,4,3,AbilityDefP5|AbilityDefP8|AbilityDefGu5,pilot_npc_outrider|pilot_npc_dynamic|pilot_npc_d7|BLACKLISTED
+pilot_ronin_Apex,Apex,Farida,Lamb,ronin,Base,true,false,8,3,6,3,3,AbilityDefG5|AbilityDefGu5|AbilityDefG8,BLACKLISTED|pilot_military|pilot_mechwarrior|pilot_athletic|pilot_lucky|name_Apex|pilot_periphery
+pilot_ronin_Arclight,Arclight,Nicolette,McKinney,ronin,Base,true,false,3,6,3,8,3,AbilityDefP5|AbilityDefT5A|AbilityDefT8A,BLACKLISTED|pilot_military|pilot_mechwarrior|pilot_criminal|pilot_tech|name_Arclight|pilot_periphery
+pilot_ronin_Blockade,Blockade,Ellis,Simonsen,ronin,Base,true,false,6,7,3,4,3,AbilityDefG5|AbilityDefP5,BLACKLISTED|pilot_military|pilot_mechwarrior|pilot_dependable|pilot_spacer|name_Blockade|pilot_periphery
+pilot_ronin_Buckshot,Buckshot,Page,Alarcon,ronin,Base,true,false,6,3,7,4,3,AbilityDefG5|AbilityDefGu5,BLACKLISTED|pilot_military|pilot_mechwarrior|pilot_cautious|pilot_dependable|name_Buckshot|pilot_periphery
+pilot_ronin_Kraken,Kraken,Tane,Bennett,ronin,Base,true,false,6,3,4,7,3,AbilityDefG5|AbilityDefT5A,BLACKLISTED|pilot_military|pilot_mechwarrior|pilot_brave|pilot_assassin|name_Kraken|pilot_periphery
+pilot_ronin_Mockingbird,Mockingbird,Aadya,Mehra,ronin,Base,true,false,3,4,7,6,3,AbilityDefT5A|AbilityDefGu5,BLACKLISTED|pilot_military|pilot_mechwarrior|pilot_klutz|pilot_naive|name_Mockingbird|pilot_periphery
+pilot_ronin_Ozone,Ozone,Einar,Aliyev,ronin,Base,true,false,4,8,5,3,3,AbilityDefP5|AbilityDefGu5|AbilityDefP8,BLACKLISTED|pilot_military|pilot_mechwarrior|pilot_cautious|pilot_jinxed|name_Ozone|pilot_periphery
+pilot_ronin_Paradise,Paradise,Aleksandr,Mizrahi,ronin,Base,true,false,3,8,3,6,3,AbilityDefP5|AbilityDefT5A|AbilityDefP8,BLACKLISTED|pilot_military|pilot_mechwarrior|pilot_dishonest|pilot_tech|name_Paradise|pilot_periphery
+pilot_ronin_Showboat,Showboat,Amanda,Ahn,ronin,Base,true,false,4,6,3,7,3,AbilityDefP5|AbilityDefT5A,BLACKLISTED|pilot_military|pilot_mechwarrior|pilot_drunk|pilot_gladiator|pilot_brave|name_Showboat|pilot_periphery
+pilot_ronin_Squire,Squire,Samuel,Dannen,ronin,Base,true,false,2,2,3,1,3,,BLACKLISTED|name_Squire|pilot_bookish|pilot_tech|pilot_brave|pilot_mechwarrior|pilot_davion
+pilot_ronin_Sumo,Sumo,Octavio,Zhou,ronin,Base,true,false,6,3,8,3,3,AbilityDefG5|AbilityDefGu5|AbilityDefGu8,BLACKLISTED|pilot_military|pilot_mechwarrior|pilot_bookish|pilot_noble|name_Sumo|pilot_periphery
+pilot_ronin_Wildfire,Wildfire,Anja,Bray,ronin,Base,true,false,8,4,5,3,3,AbilityDefG5|AbilityDefGu5|AbilityDefG8,BLACKLISTED|pilot_military|pilot_mechwarrior|pilot_merchant|pilot_honest|name_Wildfire|pilot_periphery
+pilot_ronin_Witness,Witness,Erin,Sosa,ronin,Base,true,false,3,5,4,8,3,AbilityDefP5|AbilityDefT5A|AbilityDefT8A,BLACKLISTED|pilot_military|pilot_mechwarrior|pilot_command|pilot_spacer|name_Witness|pilot_periphery
+pilot_sim_starter_behemoth,Behemoth,Miranda,Aguilera,starter,Base,true,false,3,4,5,2,3,AbilityDefGu5,BLACKLISTED|pilot_criminal|pilot_innersphere|pilot_military|pilot_spacer|pilot_steiner|pilot_brave|pilot_starter|name_Behemoth
+pilot_sim_starter_dekker,Dekker,Amir,Kowalski,starter,Base,true,false,3,4,3,4,3,,BLACKLISTED|pilot_command|pilot_innersphere|pilot_liao|pilot_military|pilot_noble|pilot_officer|pilot_spacer|pilot_mechwarrior|pilot_starter|name_Dekker
+pilot_sim_starter_glitch,Glitch,Jessica,Chernovskaya,starter,Base,true,false,5,2,3,4,3,AbilityDefG5,BLACKLISTED|pilot_criminal|pilot_innersphere|pilot_davion|pilot_starter|pilot_brave|name_Glitch
+pilot_sim_starter_medusa,Medusa,Mohammed,Benitez,starter,Base,true,false,3,4,3,3,3,,BLACKLISTED|pilot_aurigan|pilot_cautious|pilot_periphery|pilot_tech|pilot_military|pilot_officer|pilot_mechwarrior|pilot_starter|name_Medusa
+pilot_sim_starter_shoe,Shoe,Marisol,Popović,starter,Base,false,false,6,5,5,5,3,,BLACKLISTED|sample|pilot_player|pilot_starter|pilot_liao|pilot_merchant|pilot_wealthy|points-21
+pilot_sim_starter_trigger,Trigger,Juliana,Fuentes,starter,Base,false,false,6,7,6,5,3,,BLACKLISTED|sample|pilot_player|pilot_starter|pilot_taurian|pilot_tech|pilot_spacer|points-21
+pilot_story_kamea,Kamea,Kamea,Arano,story_npc,Base,false,false,8,3,5,4,3,AbilityDefG5|AbilityDefG8,BLACKLISTED|pilot_release_ksbeta|pilot_cannot_eject|pilot_cannot_be_headshot
+pilot_story_KameaGuard1,Charybdis,Charybdis,,story_npc,Base,false,false,8,4,5,4,3,AbilityDefG5|AbilityDefG8|AbilityDefGu5,BLACKLISTED
+pilot_story_KameaGuard2,Kanaloa,Kanaloa,,story_npc,Base,false,false,5,4,8,4,3,AbilityDefGu5|AbilityDefGu8|AbilityDefG5,BLACKLISTED
+pilot_story_KameaGuard3,Reynard,Reynard,,story_npc,Base,false,false,8,5,4,4,3,AbilityDefG5|AbilityDefG8|AbilityDefP5,BLACKLISTED
+pilot_story_kamea_end,Kamea,Kamea,Arano,story_npc,Base,false,false,9,6,9,6,3,AbilityDefG5|AbilityDefG8|AbilityDefGu5|AbilityDefGu8|AbilityDefP5|AbilityDefT5A,BLACKLISTED|pilot_release_ksbeta|pilot_cannot_eject|pilot_cannot_be_headshot
+pilot_story_kamea_mid,Kamea,Kamea,Arano,story_npc,Base,false,false,8,5,7,5,3,AbilityDefG5|AbilityDefG8|AbilityDefGu5|AbilityDefP5|AbilityDefT5A,BLACKLISTED|pilot_release_ksbeta|pilot_cannot_eject|pilot_cannot_be_headshot
+pilot_story_mastiff,Mastiff,Raju,Montgomery,story_npc,Base,false,false,7,5,7,8,3,AbilityDefT5A|AbilityDefT8A|AbilityDefG5|AbilityDefGu5,BLACKLISTED|pilot_release_ksbeta|pilot_cannot_eject|pilot_cannot_be_headshot
+pilot_story_SLDFAI,AI,AI,,story_npc,Base,false,false,4,6,3,3,3,AbilityDefP5,BLACKLISTED
+pilot_story_VictoriaEnd,Victoria,Victoria,Espinosa,story_npc,Base,false,false,10,10,8,5,3,AbilityDefG5|AbilityDefG8|AbilityDefGu5|AbilityDefP5|AbilityDefGu8|AbilityDefFireAndSteel,BLACKLISTED|pilot_cannot_be_headshot
+pilot_story_victoriaMid,Sentinel,Victoria,,story_npc,Base,false,false,8,2,5,4,3,AbilityDefG5|AbilityDefG8|AbilityDefGu5,pilot_npc_gunner|pilot_npc_dynamic|pilot_npc_d6|BLACKLISTED|pilot_cannot_be_headshot
+pilot_uw_Conqueror,Conqueror,Conqueror,,flashpoint_npc,Base,false,false,5,3,8,4,3,AbilityDefG5|AbilityDefGu5|AbilityDefGu8,BLACKLISTED
+pilot_uw_Ombra,Ombra,Ombra,,flashpoint_npc,Base,false,false,4,8,3,5,3,AbilityDefP5|AbilityDefP8|AbilityDefT5A,BLACKLISTED
+pilot_uw_Peregrine,Peregrine,Peregrine,,flashpoint_npc,Base,false,false,7,5,4,4,3,AbilityDefG5|AbilityDefP5,BLACKLISTED
+pilot_uw_siegebreaker1,Cheval,Carine,Damestoir,flashpoint_npc,Base,false,false,6,5,4,4,3,AbilityDefG5,BLACKLISTED
+pilot_uw_siegebreaker2,Pilot,Pilot,,flashpoint_npc,Base,false,false,5,6,4,4,3,AbilityDefP5,BLACKLISTED
+pilot_uw_siegebreaker3,Flanker,Flanker,,flashpoint_npc,Base,false,false,5,8,4,4,3,AbilityDefP5|AbilityDefP8|AbilityDefG5,BLACKLISTED
+pilot_uw_siegebreaker4,Gunner,Gunner,,flashpoint_npc,Base,false,false,6,5,4,4,3,AbilityDefG5,BLACKLISTED
+pilot_uw_Viscacha,Viscacha,Viscacha,,flashpoint_npc,Base,false,false,6,6,5,3,3,AbilityDefP5|AbilityDefGu5,BLACKLISTED
