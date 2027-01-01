@@ -1,0 +1,14 @@
+{
+	"Name": "BattleTechArchipelago",
+	"Enabled": true,
+	"Version": "0.1.0",
+	"Description": "Connects BATTLETECH to Archipelago multiworld randomizers.",
+	"Author": "Intelartificial",
+	"BattleTechVersionMin": "1.9.1",
+	"DLL": "BattleTechArchipelago.dll",
+	"DLLEntryPoint": "BattleTechArchipelago.Main.Init",
+	"Settings": {
+		"ClientPort": 38295,
+		"PanelKey": "F2"
+	}
+}
