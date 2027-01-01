@@ -1,8 +1,0 @@
-Ammo Sanity: Weapons comes with their amuniation
-Shop: Fraction shop/ found item none
-Salvage: Only found item, vanilla, none
-Filler: Random Equipments drop, money
-
-Start: Number 
-
-Goal: Main quest, Main quest + DLC, Main Quest + X Flashpoint

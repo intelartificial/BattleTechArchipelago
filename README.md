@@ -65,7 +65,7 @@ game code to this repository.
 ## AI disclosure
 
 This mod was made with the help of generative AI (Claude, by Anthropic). The AI wrote the code, tests and documentation,
-based on the maintainer's design, game data and decisions. The maintainer tested the mod in the game.
+based on the maintainer's design, game data and decisions. The maintainer tested the mod in the game and code reviewed every line written by the AI.
 
 ## License
 
